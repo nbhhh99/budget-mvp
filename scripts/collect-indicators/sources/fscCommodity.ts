@@ -7,9 +7,7 @@ const PROVIDER = 'fsc-gold'
 // 문서로 확인된 엔드포인트·필드):
 //   GET https://apis.data.go.kr/1160100/service/GetGeneralProductInfoService/getGoldPriceInfo
 //   basDt(기준일)·srtnCd(단축코드)·itmsNm(종목명)·clpr(종가)·vs(전일 대비)·fltRt(등락률)
-// 대상 종목은 "금 99.99_1Kg"(단축코드 04020000)만 쓴다(국제 금과 섞지 않는다 —
-// gold-international은 이 파일이 아니라 alphaVantageMarkets.ts가 다루고, 그쪽은
-// 여전히 미구현이다).
+// 대상 종목은 "금 99.99_1Kg"(단축코드 04020000)만 쓴다(국제 금 시세는 다루지 않는다).
 //
 // clpr은 종목명("...1Kg")과 달리 원/kg이 아니라 이미 원/g 단위다 — 활용자가이드의
 // 응답 예제(2022-09-19 기준 clpr=74560)가 그 시점의 실제 KRX 금 시세(원/g 기준)와

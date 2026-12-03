@@ -90,40 +90,6 @@
       "freshness": "fresh"
     },
     {
-      "id": "stock-sp500",
-      "category": "stock",
-      "name": "S&P 500",
-      "value": null,
-      "unit": "포인트",
-      "change": null,
-      "changeRate": null,
-      "referenceDate": "2026-08-25",
-      "updatedAt": "2026-08-25T08:06:28.208Z",
-      "timezone": "Asia/Seoul",
-      "sourceId": "alpha-vantage",
-      "sourceName": "Alpha Vantage",
-      "sourceUrl": "https://www.alphavantage.co",
-      "marketStatus": "unknown",
-      "freshness": "pending"
-    },
-    {
-      "id": "stock-nasdaq",
-      "category": "stock",
-      "name": "NASDAQ Composite",
-      "value": null,
-      "unit": "포인트",
-      "change": null,
-      "changeRate": null,
-      "referenceDate": "2026-08-25",
-      "updatedAt": "2026-08-25T08:06:28.208Z",
-      "timezone": "Asia/Seoul",
-      "sourceId": "alpha-vantage",
-      "sourceName": "Alpha Vantage",
-      "sourceUrl": "https://www.alphavantage.co",
-      "marketStatus": "unknown",
-      "freshness": "pending"
-    },
-    {
       "id": "oil-wti",
       "category": "oil",
       "name": "WTI",
@@ -209,23 +175,6 @@
       "sourceUrl": "https://www.data.go.kr/data/15094805/openapi.do",
       "marketStatus": "closed",
       "freshness": "fresh"
-    },
-    {
-      "id": "gold-international",
-      "category": "gold",
-      "name": "국제 금",
-      "value": null,
-      "unit": "달러/트로이온스",
-      "change": null,
-      "changeRate": null,
-      "referenceDate": "2026-08-25",
-      "updatedAt": "2026-08-25T08:06:28.208Z",
-      "timezone": "Asia/Seoul",
-      "sourceId": "alpha-vantage",
-      "sourceName": "Alpha Vantage",
-      "sourceUrl": "https://www.alphavantage.co",
-      "marketStatus": "unknown",
-      "freshness": "pending"
     }
   ]
 }

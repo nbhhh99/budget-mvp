@@ -64,15 +64,24 @@ describe('computeFreshness', () => {
     // updatedAt은 계속 "지금"으로 갱신되지만, 응답의 최신 값 자체(referenceDate)는
     // 며칠째 그대로였다 — updatedAt만 보면 "fresh"로 잘못 표시된다.
     expect(
-      computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-19', category: 'oil' }, now),
+      computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-05', category: 'oil' }, now),
     ).toBe('stale')
   })
 
-  it('평일 발표 카테고리(환율·주식·금·해외유가)는 4일까지는 fresh, 5일부터 stale이다', () => {
-    for (const category of ['exchange', 'stock', 'gold', 'oil'] as const) {
+  it('평일 발표 카테고리(환율·주식·금)는 4일까지는 fresh, 5일부터 stale이다', () => {
+    for (const category of ['exchange', 'stock', 'gold'] as const) {
       expect(computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-21', category }, now)).toBe('fresh')
       expect(computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-20', category }, now)).toBe('stale')
     }
+  })
+
+  it('해외유가(EIA 주 1회 공개)는 14일까지는 fresh, 15일부터 stale이다', () => {
+    expect(computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-11', category: 'oil' }, now)).toBe(
+      'fresh',
+    )
+    expect(computeFreshness({ value: 1, updatedAt: now.toISOString(), referenceDate: '2026-08-10', category: 'oil' }, now)).toBe(
+      'stale',
+    )
   })
 
   it('기름값(매일 발표)은 2일까지는 fresh, 3일부터 stale이다', () => {
@@ -148,7 +157,7 @@ describe('getIndicatorBasisKind / UPDATE_SCHEDULE_LABEL', () => {
     expect(UPDATE_SCHEDULE_LABEL.stock).toBe('평일 오후 4시 30분')
     expect(UPDATE_SCHEDULE_LABEL.gold).toBe('평일 오후 4시 30분')
     expect(UPDATE_SCHEDULE_LABEL.fuel).toBe('매일 오전 7시')
-    expect(UPDATE_SCHEDULE_LABEL.oil).toBe('평일 오전 9시')
+    expect(UPDATE_SCHEDULE_LABEL.oil).toBe('주 1회 (미국 발표 기준 약 1주 늦게 반영)')
     expect(UPDATE_SCHEDULE_LABEL.crypto).toBe('화면 진입 시 확인')
     expect(UPDATE_SCHEDULE_LABEL.macro).toBe('재무 브리핑 업데이트 시 반영')
   })

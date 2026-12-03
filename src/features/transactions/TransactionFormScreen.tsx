@@ -145,6 +145,9 @@ export function TransactionFormScreen() {
             })
           },
           durationMs: 4000,
+          // 저장 직후 홈에서 바로 월별 내역으로 들어가면 이 토스트가 하단 합계 바
+          // (수입·지출·저축)를 가렸다 — 홈을 벗어나면 닫는다.
+          scopePath: '/',
         })
         navigate('/')
       }

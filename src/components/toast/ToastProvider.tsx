@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ToastContext, type ToastOptions } from './context'
 import './toast.css'
 
@@ -25,8 +25,14 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     }, options.durationMs ?? 3000)
   }, [])
 
+  const notifyRouteChange = useCallback((pathname: string) => {
+    setToast((current) => (current?.scopePath !== undefined && current.scopePath !== pathname ? null : current))
+  }, [])
+
+  const value = useMemo(() => ({ showToast, notifyRouteChange }), [showToast, notifyRouteChange])
+
   return (
-    <ToastContext.Provider value={{ showToast }}>
+    <ToastContext.Provider value={value}>
       {children}
       {toast && (
         <div className="toast" role="status">

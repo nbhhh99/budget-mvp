@@ -39,9 +39,6 @@ export function IndicatorCard({ indicator }: IndicatorCardProps) {
           <p className={`indicator-card__change indicator-card__change--${direction}`}>
             <span aria-hidden="true">{DIRECTION_ICON[direction]}</span> {formatChangeText(indicator.change, indicator.changeRate)}
           </p>
-          {/* S&P 500·NASDAQ Composite·국제 금처럼 아직 정식 연동되지 않은 지표는
-              value가 없어 이 hasValue 분기에 들어오지 않는다 — "업데이트 주기"를
-              안내할 실제 일정이 없는 지표는 자연스럽게 걸러진다. */}
           <p className="indicator-card__schedule">업데이트 주기 · {UPDATE_SCHEDULE_LABEL[indicator.category]}</p>
           <p className="indicator-card__basis">
             {INDICATOR_BASIS_LABEL[basisKind]} ·{' '}
