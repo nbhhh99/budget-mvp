@@ -1,9 +1,5 @@
 [
   {
-    "referenceDate": "2026-10-19",
-    "value": 178960
-  },
-  {
     "referenceDate": "2026-10-20",
     "value": 176350
   },
@@ -118,5 +114,9 @@
   {
     "referenceDate": "2026-12-01",
     "value": 155060
+  },
+  {
+    "referenceDate": "2026-12-02",
+    "value": 153600
   }
 ]
