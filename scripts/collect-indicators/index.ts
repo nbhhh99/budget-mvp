@@ -22,7 +22,6 @@ import { collectOpinetFuel } from './sources/opinetFuel'
 import { collectFscIndex } from './sources/fscIndex'
 import { collectFscGold } from './sources/fscCommodity'
 import { collectEiaOil } from './sources/eiaOil'
-import { collectAlphaVantageMarkets } from './sources/alphaVantageMarkets'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const dataDir = path.resolve(here, '../../public/data/indicators')
@@ -38,7 +37,6 @@ const PROVIDER_GROUP: Record<string, Exclude<Group, 'all'>> = {
   'fsc-gold': 'domestic', // KRX 금 — 평일 16:30 KST
   'opinet-fuel': 'fuel', // 국내 기름값 — 매일 07:00 KST
   eia: 'global', // WTI·Brent — 평일 09:00 KST
-  'alpha-vantage': 'global', // 해외지수·국제 금(현재 미구현) — 평일 09:00 KST
 }
 
 // 이 스크립트가 다루는 지표 전체 목록. 아직 한 번도 수집되지 않은 항목은 여기
@@ -60,14 +58,11 @@ const MANIFEST: {
   { id: 'fx-eur-krw', category: 'exchange', name: '원·유로 환율', unit: '원', sourceId: 'eximbank-fx', sourceName: '한국수출입은행', sourceUrl: 'https://www.koreaexim.go.kr', range: [100, 5000] },
   { id: 'stock-kospi', category: 'stock', name: 'KOSPI', unit: '포인트', sourceId: 'fsc-index', sourceName: '금융위원회(한국거래소 제공)', sourceUrl: 'https://www.data.go.kr/data/15094807/openapi.do', range: [100, 10000] },
   { id: 'stock-kosdaq', category: 'stock', name: 'KOSDAQ', unit: '포인트', sourceId: 'fsc-index', sourceName: '금융위원회(한국거래소 제공)', sourceUrl: 'https://www.data.go.kr/data/15094807/openapi.do', range: [50, 5000] },
-  { id: 'stock-sp500', category: 'stock', name: 'S&P 500', unit: '포인트', sourceId: 'alpha-vantage', sourceName: 'Alpha Vantage', sourceUrl: 'https://www.alphavantage.co', range: [100, 20000] },
-  { id: 'stock-nasdaq', category: 'stock', name: 'NASDAQ Composite', unit: '포인트', sourceId: 'alpha-vantage', sourceName: 'Alpha Vantage', sourceUrl: 'https://www.alphavantage.co', range: [100, 50000] },
   { id: 'oil-wti', category: 'oil', name: 'WTI', unit: '달러/배럴', sourceId: 'eia', sourceName: 'U.S. Energy Information Administration', sourceUrl: 'https://www.eia.gov/opendata', range: [0, 500] },
   { id: 'oil-brent', category: 'oil', name: 'Brent', unit: '달러/배럴', sourceId: 'eia', sourceName: 'U.S. Energy Information Administration', sourceUrl: 'https://www.eia.gov/opendata', range: [0, 500] },
   { id: 'fuel-gasoline', category: 'fuel', name: '전국 평균 휘발유', unit: '원/리터', sourceId: 'opinet-fuel', sourceName: '한국석유공사 오피넷', sourceUrl: 'https://www.opinet.co.kr', range: [300, 5000] },
   { id: 'fuel-diesel', category: 'fuel', name: '전국 평균 경유', unit: '원/리터', sourceId: 'opinet-fuel', sourceName: '한국석유공사 오피넷', sourceUrl: 'https://www.opinet.co.kr', range: [300, 5000] },
   { id: 'gold-krx', category: 'gold', name: 'KRX 금시장(국내 금)', unit: '원/g', sourceId: 'fsc-gold', sourceName: '금융위원회(한국거래소 제공)', sourceUrl: 'https://www.data.go.kr/data/15094805/openapi.do', range: [1000, 1000000] },
-  { id: 'gold-international', category: 'gold', name: '국제 금', unit: '달러/트로이온스', sourceId: 'alpha-vantage', sourceName: 'Alpha Vantage', sourceUrl: 'https://www.alphavantage.co', range: [100, 100000] },
 ]
 
 function parseGroup(argv: string[]): Group {
@@ -98,7 +93,6 @@ async function collectAll(group: Group): Promise<{ collected: CollectedIndicator
     { providerId: 'fsc-index', run: collectFscIndex },
     { providerId: 'fsc-gold', run: collectFscGold },
     { providerId: 'eia', run: collectEiaOil },
-    { providerId: 'alpha-vantage', run: collectAlphaVantageMarkets },
   ].filter((c) => group === 'all' || PROVIDER_GROUP[c.providerId] === group)
 
   const settled = await Promise.allSettled(calls.map((c) => c.run()))
