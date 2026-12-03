@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:20:25.484Z",
+  "generatedAt": "2026-12-03T22:40:11.950Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -94,36 +94,36 @@
       "category": "oil",
       "name": "WTI",
       "symbol": "RWTC",
-      "value": 82.24,
+      "value": 86.72,
       "unit": "달러/배럴",
-      "change": 0.82,
-      "changeRate": 1.01,
-      "referenceDate": "2026-11-24",
-      "updatedAt": "2026-12-02T18:58:37.635Z",
+      "change": 3.95,
+      "changeRate": 4.77,
+      "referenceDate": "2026-12-01",
+      "updatedAt": "2026-12-03T22:40:11.950Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eia",
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "oil-brent",
       "category": "oil",
       "name": "Brent",
       "symbol": "RBRTE",
-      "value": 91.8,
+      "value": 98.28,
       "unit": "달러/배럴",
-      "change": 0.6,
-      "changeRate": 0.66,
-      "referenceDate": "2026-11-24",
-      "updatedAt": "2026-12-02T18:58:37.635Z",
+      "change": -0.85,
+      "changeRate": -0.86,
+      "referenceDate": "2026-12-01",
+      "updatedAt": "2026-12-03T22:40:11.950Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eia",
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fuel-gasoline",
@@ -140,7 +140,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-diesel",
@@ -157,7 +157,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "gold-krx",
