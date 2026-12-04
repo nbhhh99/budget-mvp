@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:55:29.472Z",
+  "generatedAt": "2026-12-04T11:55:03.600Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -99,13 +99,13 @@
       "change": 3.95,
       "changeRate": 4.77,
       "referenceDate": "2026-12-01",
-      "updatedAt": "2026-12-03T22:40:11.950Z",
+      "updatedAt": "2026-12-04T11:55:03.600Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eia",
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "oil-brent",
@@ -117,13 +117,13 @@
       "change": -0.85,
       "changeRate": -0.86,
       "referenceDate": "2026-12-01",
-      "updatedAt": "2026-12-03T22:40:11.950Z",
+      "updatedAt": "2026-12-04T11:55:03.600Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eia",
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fuel-gasoline",
@@ -140,7 +140,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-diesel",
@@ -157,7 +157,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "gold-krx",
