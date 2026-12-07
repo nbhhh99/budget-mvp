@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-07T04:59:03.853Z",
+  "generatedAt": "2026-12-07T20:55:55.093Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
       "category": "exchange",
       "name": "원·달러 환율",
       "symbol": "USD",
-      "value": 1321,
+      "value": 1317.3,
       "unit": "원",
-      "change": -5.1,
-      "changeRate": -0.38,
-      "referenceDate": "2026-12-04",
-      "updatedAt": "2026-12-04T16:14:30.155Z",
+      "change": -3.7,
+      "changeRate": -0.28,
+      "referenceDate": "2026-12-07",
+      "updatedAt": "2026-12-07T20:55:55.093Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-jpy100-krw",
       "category": "exchange",
       "name": "원·100엔 환율",
       "symbol": "JPY(100)",
-      "value": 820.9,
+      "value": 819.7,
       "unit": "원",
-      "change": -3.94,
-      "changeRate": -0.48,
-      "referenceDate": "2026-12-04",
-      "updatedAt": "2026-12-04T16:14:30.155Z",
+      "change": -1.2,
+      "changeRate": -0.15,
+      "referenceDate": "2026-12-07",
+      "updatedAt": "2026-12-07T20:55:55.093Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-eur-krw",
       "category": "exchange",
       "name": "원·유로 환율",
       "symbol": "EUR",
-      "value": 1428.93,
+      "value": 1425.78,
       "unit": "원",
-      "change": -8.3,
-      "changeRate": -0.58,
-      "referenceDate": "2026-12-04",
-      "updatedAt": "2026-12-04T16:14:30.155Z",
+      "change": -3.15,
+      "changeRate": -0.22,
+      "referenceDate": "2026-12-07",
+      "updatedAt": "2026-12-07T20:55:55.093Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "stock-kospi",
@@ -105,7 +105,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "oil-brent",
@@ -123,7 +123,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-gasoline",
