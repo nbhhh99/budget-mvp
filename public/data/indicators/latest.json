@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:39:01.887Z",
+  "generatedAt": "2026-12-12T00:42:05.358Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -105,7 +105,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "oil-brent",
@@ -123,7 +123,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-gasoline",
