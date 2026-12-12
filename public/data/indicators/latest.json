@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:42:05.358Z",
+  "generatedAt": "2026-12-12T11:42:54.727Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -129,35 +129,35 @@
       "id": "fuel-gasoline",
       "category": "fuel",
       "name": "전국 평균 휘발유",
-      "value": 1851.48,
+      "value": 1847.75,
       "unit": "원/리터",
-      "change": -0.3,
-      "changeRate": -0.02,
-      "referenceDate": "2026-12-11",
-      "updatedAt": "2026-12-11T11:23:26.428Z",
+      "change": -3.85,
+      "changeRate": -0.21,
+      "referenceDate": "2026-12-12",
+      "updatedAt": "2026-12-12T11:42:54.727Z",
       "timezone": "Asia/Seoul",
       "sourceId": "opinet-fuel",
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fuel-diesel",
       "category": "fuel",
       "name": "전국 평균 경유",
-      "value": 1839.53,
+      "value": 1836.33,
       "unit": "원/리터",
-      "change": -0.3,
-      "changeRate": -0.02,
-      "referenceDate": "2026-12-11",
-      "updatedAt": "2026-12-11T11:23:26.428Z",
+      "change": -3.53,
+      "changeRate": -0.19,
+      "referenceDate": "2026-12-12",
+      "updatedAt": "2026-12-12T11:42:54.727Z",
       "timezone": "Asia/Seoul",
       "sourceId": "opinet-fuel",
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "gold-krx",
