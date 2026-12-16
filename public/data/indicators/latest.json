@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:29:25.358Z",
+  "generatedAt": "2026-12-16T18:11:37.525Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -11,13 +11,13 @@
       "change": 14.2,
       "changeRate": 1.07,
       "referenceDate": "2026-12-16",
-      "updatedAt": "2026-12-16T03:04:03.907Z",
+      "updatedAt": "2026-12-16T18:11:37.525Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-jpy100-krw",
@@ -29,13 +29,13 @@
       "change": 9.01,
       "changeRate": 1.1,
       "referenceDate": "2026-12-16",
-      "updatedAt": "2026-12-16T03:04:03.907Z",
+      "updatedAt": "2026-12-16T18:11:37.525Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-eur-krw",
@@ -47,13 +47,13 @@
       "change": 18.26,
       "changeRate": 1.29,
       "referenceDate": "2026-12-16",
-      "updatedAt": "2026-12-16T03:04:03.907Z",
+      "updatedAt": "2026-12-16T18:11:37.525Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "stock-kospi",
@@ -105,7 +105,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "oil-brent",
@@ -123,7 +123,7 @@
       "sourceName": "U.S. Energy Information Administration",
       "sourceUrl": "https://www.eia.gov/opendata",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-gasoline",
