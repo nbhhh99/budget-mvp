@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:00:05.043Z",
+  "generatedAt": "2026-12-22T04:43:24.900Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -140,7 +140,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fuel-diesel",
@@ -157,7 +157,7 @@
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "gold-krx",
