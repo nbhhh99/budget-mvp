@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:43:54.235Z",
+  "generatedAt": "2026-12-25T14:58:47.700Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -11,13 +11,13 @@
       "change": 0.6,
       "changeRate": 0.04,
       "referenceDate": "2026-12-24",
-      "updatedAt": "2026-12-24T14:59:22.578Z",
+      "updatedAt": "2026-12-25T14:58:47.700Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-jpy100-krw",
@@ -29,13 +29,13 @@
       "change": -0.83,
       "changeRate": -0.1,
       "referenceDate": "2026-12-24",
-      "updatedAt": "2026-12-24T14:59:22.578Z",
+      "updatedAt": "2026-12-25T14:58:47.700Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fx-eur-krw",
@@ -47,13 +47,13 @@
       "change": -2.98,
       "changeRate": -0.21,
       "referenceDate": "2026-12-24",
-      "updatedAt": "2026-12-24T14:59:22.578Z",
+      "updatedAt": "2026-12-25T14:58:47.700Z",
       "timezone": "Asia/Seoul",
       "sourceId": "eximbank-fx",
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "stock-kospi",
