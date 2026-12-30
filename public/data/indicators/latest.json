@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:54:23.040Z",
+  "generatedAt": "2026-12-30T02:26:16.587Z",
   "indicators": [
     {
       "id": "fx-usd-krw",
@@ -17,7 +17,7 @@
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fx-jpy100-krw",
@@ -35,7 +35,7 @@
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "fx-eur-krw",
@@ -53,7 +53,7 @@
       "sourceName": "한국수출입은행",
       "sourceUrl": "https://www.koreaexim.go.kr",
       "marketStatus": "closed",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     {
       "id": "stock-kospi",
@@ -129,35 +129,35 @@
       "id": "fuel-gasoline",
       "category": "fuel",
       "name": "전국 평균 휘발유",
-      "value": 1804.24,
+      "value": 1803.6,
       "unit": "원/리터",
-      "change": -1.09,
-      "changeRate": -0.06,
-      "referenceDate": "2026-12-29",
-      "updatedAt": "2026-12-29T04:07:28.119Z",
+      "change": -0.65,
+      "changeRate": -0.04,
+      "referenceDate": "2026-12-30",
+      "updatedAt": "2026-12-30T02:26:16.587Z",
       "timezone": "Asia/Seoul",
       "sourceId": "opinet-fuel",
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "fuel-diesel",
       "category": "fuel",
       "name": "전국 평균 경유",
-      "value": 1796.85,
+      "value": 1795.68,
       "unit": "원/리터",
-      "change": -1.08,
+      "change": -1.07,
       "changeRate": -0.06,
-      "referenceDate": "2026-12-29",
-      "updatedAt": "2026-12-29T04:07:28.119Z",
+      "referenceDate": "2026-12-30",
+      "updatedAt": "2026-12-30T02:26:16.587Z",
       "timezone": "Asia/Seoul",
       "sourceId": "opinet-fuel",
       "sourceName": "한국석유공사 오피넷",
       "sourceUrl": "https://www.opinet.co.kr",
       "marketStatus": "unknown",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     {
       "id": "gold-krx",
